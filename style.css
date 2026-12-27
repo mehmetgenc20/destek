@@ -23,3 +23,6 @@ table { border-collapse:collapse; width:100%; font-size:15.5px; }
 th, td { text-align:left; vertical-align:top; padding:9px 10px; border-bottom:1px solid var(--line); }
 th { font-weight:600; color:var(--muted); font-size:14px; }
 footer { margin-top:44px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:14.5px; }
+
+.diller { margin-top: 10px; line-height: 2; }
+.diller a { white-space: nowrap; }
